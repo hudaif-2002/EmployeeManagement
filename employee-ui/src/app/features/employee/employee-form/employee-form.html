@@ -1,0 +1,77 @@
+<h2>
+
+@if(employeeId){
+
+Edit Employee
+
+}
+
+@else{
+
+Add Employee
+
+}
+
+</h2>
+
+<form [formGroup]="employeeForm" (ngSubmit)="save()">
+
+<div>
+
+<label>Name</label>
+
+<input formControlName="name">
+
+</div>
+
+<div>
+
+<label>Email</label>
+
+<input formControlName="email">
+
+</div>
+
+<div>
+
+<label>Salary</label>
+
+<input
+type="number"
+formControlName="salary">
+
+</div>
+
+<div>
+
+<label>Department</label>
+
+<select formControlName="departmentId">
+
+<option value="">Select Department</option>
+
+@for(dept of departments;track dept.id){
+
+<option [value]="dept.id">
+
+{{dept.name}}
+
+</option>
+
+}
+
+</select>
+
+</div>
+
+<br>
+
+<button type="button" (click)="save()">
+    Save
+</button>
+
+
+<h2>Test</h2>
+
+
+</form>

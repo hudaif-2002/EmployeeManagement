@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+
+# .NET
+**/bin/
+**/obj/
+
+# Angular
+**/node_modules/
+**/dist/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# User files
+*.user

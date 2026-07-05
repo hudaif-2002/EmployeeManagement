@@ -1,0 +1,79 @@
+<h2>Employee Management</h2>
+
+<p>Total Employees : {{ employees.length }}</p>
+
+<br>
+
+<button routerLink="/employee/add">
+
+    Add Employee
+
+</button>
+
+<br><br>
+
+<table border="1" cellpadding="10">
+
+    <thead>
+
+        <tr>
+
+            <th>Id</th>
+
+            <th>Name</th>
+
+            <th>Email</th>
+
+            <th>Salary</th>
+
+            <th>Department</th>
+
+            <th>Actions</th>
+
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+        @for(employee of employees; track employee.id){
+
+        <tr>
+
+            <td>{{employee.id}}</td>
+
+            <td>{{employee.name}}</td>
+
+            <td>{{employee.email}}</td>
+
+            <td>{{employee.salary}}</td>
+
+            <td>{{employee.department?.name}}</td>
+
+            <td>
+
+                <button
+                    [routerLink]="['/employee/edit', employee.id]">
+
+                    Edit
+
+                </button>
+
+                &nbsp;
+
+                <button
+                    (click)="delete(employee.id)">
+
+                    Delete
+
+                </button>
+
+            </td>
+
+        </tr>
+
+        }
+
+    </tbody>
+
+</table>
