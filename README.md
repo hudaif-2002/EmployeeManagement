@@ -29,7 +29,6 @@ A Full Stack Employee Management System built using ASP.NET Core Web API and Ang
 - Department CRUD
 - Protected Routes
 - Authorization
-- Responsive Angular UI
 
 ## Run Backend
 
